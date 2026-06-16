@@ -1,0 +1,13 @@
+description = "Produce the next six-part build guide"
+
+prompt = """
+Run the workflow in @{docs/playbooks/milestone.md}.
+
+Read the active mode and current phase from PROJECT.md, find the next milestone
+in docs/progress.md, and write docs/milestones/<phase>.<n>-<slug>.md in the
+six-part format (Concept, ADR, Guided build, Challenges, Verify, Stretch).
+Respect the mode — in `guided`, deliver annotated snippets only and never edit
+application code.
+
+Which milestone or focus (optional): {{args}}
+"""

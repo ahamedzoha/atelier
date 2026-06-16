@@ -1,0 +1,13 @@
+description = "Review a decision record you wrote (never write it for you)"
+
+prompt = """
+Run the workflow in @{docs/playbooks/adr-review.md}.
+
+You review only — never write or rewrite the ADR. Check problem framing, option
+fairness, trade-offs and consequences, reversibility, the revisit trigger, and
+weak reasoning. Deliver pointed questions and concrete suggestions; the user
+writes the words. If it supersedes an earlier ADR, confirm the index in
+docs/adr/README.md is updated.
+
+Which ADR (path or number): {{args}}
+"""

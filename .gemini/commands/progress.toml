@@ -1,0 +1,13 @@
+description = "Locate yourself, log the session, plan what's next"
+
+prompt = """
+Run the workflow in @{docs/playbooks/progress.md}.
+
+Read PROJECT.md, docs/progress.md, and the actual repo (trust the repo over the
+doc). Locate the user, name concrete progress, append a dated session-log entry,
+propose the single next action, and check docs/learning-debt.md for anything
+worth pulling in. If the user seems stuck, shrink the next step — don't answer
+with more theory.
+
+Anything specific to focus on: {{args}}
+"""

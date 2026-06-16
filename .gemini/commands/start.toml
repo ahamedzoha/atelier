@@ -1,0 +1,12 @@
+description = "Onboarding interview — turn this template into your project"
+
+prompt = """
+Run the onboarding workflow defined in @{docs/playbooks/start.md}.
+
+Welcome the user, run a short conversational interview (idea, background, goals,
+mode, stack, pace) — two questions at a time, never a giant form — then write
+PROJECT.md, the design skeleton, and the roadmap in docs/progress.md, and offer
+to write the first milestone. Keep it warm and brief.
+
+Extra context from the user: {{args}}
+"""

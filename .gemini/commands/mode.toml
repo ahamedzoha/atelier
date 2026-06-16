@@ -1,0 +1,13 @@
+description = "Switch the code-generation dial: guided / collab / autopilot"
+
+prompt = """
+Run the workflow in @{docs/playbooks/mode.md}.
+
+Read the current mode from PROJECT.md, confirm the trade-off of the target mode
+in one line, update the `Mode` field and the `**Current mode:**` line in
+PROJECT.md (the single source for mode), and confirm the new rules. Modes:
+`guided` (AI writes no app code), `collab` (split), `autopilot` (AI writes the
+code and teaches). Full definitions in @{docs/MODES.md}.
+
+Target mode (optional): {{args}}
+"""

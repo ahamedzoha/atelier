@@ -1,0 +1,26 @@
+# This template is mostly Markdown — your project will add its own ignores.
+# A few sensible defaults so secrets and noise never get committed:
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+# (kept on purpose: .vscode/ is fine to share; add it back if you prefer not to)
+
+# Dependencies & build output (your stack will add specifics)
+node_modules/
+dist/
+build/
+.cache/
+coverage/
+
+# AI tool local state (keep the shared configs; ignore per-user scratch)
+.claude/settings.local.json
+.gemini/tmp/
